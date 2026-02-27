@@ -1,0 +1,47 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 20px;
+    background-color: #f0f4f8;
+}
+
+h1, h2 {
+    color: #333;
+}
+
+.form {
+    margin-bottom: 20px;
+}
+
+label {
+    margin-right: 10px;
+}
+
+input, select, button {
+    margin-right: 10px;
+    padding: 5px;
+}
+
+table {
+    width: 80%;
+    border-collapse: collapse;
+    margin-top: 10px;
+}
+
+th, td {
+    border: 1px solid #ccc;
+    padding: 10px;
+    text-align: center;
+}
+
+#historique {
+    list-style-type: none;
+    padding-left: 0;
+}
+
+#historique li {
+    background: #fff;
+    padding: 5px 10px;
+    margin-bottom: 5px;
+    border-radius: 4px;
+    box-shadow: 1px 1px 3px rgba(0,0,0,0.1);
+}
